@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Gestión</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- LOGIN -->
+    <section id="login">
+        <h2>Login</h2>
+
+        <input type="email" id="correo" placeholder="Correo">
+        
+        <input type="password" id="password" placeholder="Contraseña">
+
+        <button onclick="login()">Ingresar</button>
+
+        <p id="error"></p>
+    </section>
+
+    <!-- DASHBOARD -->
+    <section id="dashboard" style="display:none;">
+        <h2>Dashboard</h2>
+
+        <button onclick="mostrarProductos()">
+            Ir a Productos
+        </button>
+
+        <button onclick="cerrarSesion()">
+            Cerrar sesión
+        </button>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section id="productos" style="display:none;">
+        <h2>Gestión de Productos</h2>
+
+        <input type="text" id="nombre" placeholder="Nombre producto">
+
+        <input type="number" id="precio" placeholder="Precio">
+
+        <button onclick="agregarProducto()">
+            Agregar
+        </button>
+
+        <ul id="listaProductos"></ul>
+
+        <button onclick="volverDashboard()">
+            Volver
+        </button>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
